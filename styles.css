@@ -1,0 +1,577 @@
+/* 全局样式 */
+:root {
+    --primary-color: #4a6fa5;
+    --secondary-color: #6b8cae;
+    --accent-color: #ff6b6b;
+    --text-color: #333;
+    --light-bg: #f8f9fa;
+    --dark-bg: #343a40;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+h1, h2, h3, h4 {
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: var(--border-radius);
+    padding: 0.8rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* 头部样式 */
+header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+}
+
+header h2 {
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+    font-weight: 400;
+}
+
+/* 介绍部分样式 */
+.intro {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.intro h3 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.intro p {
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    font-size: 1.1rem;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.feature {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    background-color: white;
+    box-shadow: var(--box-shadow);
+}
+
+.feature-icon {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.highlights {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.highlight {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+/* 测评选项样式 */
+.test-options {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.test-options h3 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.options-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.option {
+    flex: 1;
+    min-width: 300px;
+    max-width: 450px;
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 2rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.option.recommended {
+    border: 2px solid var(--accent-color);
+}
+
+.recommendation-tag {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--accent-color);
+    color: white;
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.option-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.option-header h4 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.option ul {
+    list-style-type: none;
+    margin-bottom: 2rem;
+}
+
+.option li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.option-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.option-footer strong {
+    display: block;
+    font-size: 1.1rem;
+    color: var(--primary-color);
+}
+
+.start-btn {
+    background-color: var(--primary-color);
+    color: white;
+    margin-top: auto;
+}
+
+.start-btn:hover {
+    background-color: var(--secondary-color);
+}
+
+/* 科学基础部分样式 */
+.scientific-basis {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.scientific-basis h3 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.basis-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.basis-item {
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+}
+
+.basis-item h4 {
+    color: var(--secondary-color);
+}
+
+/* 隐私部分样式 */
+.privacy {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background-color: var(--dark-bg);
+    color: white;
+    border-radius: var(--border-radius);
+}
+
+.privacy h3 {
+    color: white;
+    font-size: 1.8rem;
+}
+
+.privacy-features {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.privacy-feature {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: 600px;
+}
+
+.privacy-icon {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+}
+
+.privacy-guarantees {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.privacy-guarantees span {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* CTA部分样式 */
+.cta {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.cta h3 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.main-cta {
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+    margin-top: 1rem;
+}
+
+/* 测评部分样式 */
+.assessment-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.assessment-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.back-btn {
+    background: none;
+    color: var(--primary-color);
+    padding: 0.5rem;
+    margin-right: 1rem;
+}
+
+.progress-container {
+    flex: 1;
+    height: 8px;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-right: 1rem;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: var(--primary-color);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.question-counter {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.question-container {
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.question {
+    margin-bottom: 1.5rem;
+}
+
+.question-text {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.option-item:hover {
+    background-color: #f0f0f0;
+}
+
+.option-item.selected {
+    background-color: rgba(74, 111, 165, 0.1);
+    border-color: var(--primary-color);
+}
+
+.option-item input {
+    margin-right: 1rem;
+}
+
+.navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.prev-btn, .next-btn {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.prev-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* 结果页面样式 */
+.results-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.results-container h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.results-summary {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.result-score {
+    text-align: center;
+}
+
+.score-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+}
+
+.score-value {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.score-label {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.dimension-scores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.dimension {
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 1.5rem;
+    min-width: 200px;
+    text-align: center;
+}
+
+.dimension-name {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.dimension-score {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.results-interpretation {
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.results-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.restart-btn {
+    background-color: #6c757d;
+    color: white;
+}
+
+.save-results-btn {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* 语言切换按钮样式 */
+.language-switcher {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 5px;
+}
+
+.lang-btn {
+    background-color: transparent;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.lang-btn.active {
+    background-color: #4a90e2;
+    color: white;
+    border-color: #4a90e2;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .feature {
+        min-width: 100%;
+    }
+    
+    .option {
+        min-width: 100%;
+    }
+    
+    .basis-item {
+        min-width: 100%;
+    }
+    
+    .privacy-feature {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .navigation-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .prev-btn, .next-btn {
+        width: 100%;
+    }
+}

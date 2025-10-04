@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>性压抑指数计算器 - Sexual Repression Index Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="language-switcher">
+            <button class="lang-btn active" data-lang="zh">中文</button>
+            <button class="lang-btn" data-lang="en">English</button>
+        </div>
+        <header>
+            <h1 data-i18n="title">性压抑指数计算器</h1>
+            <h2 data-i18n="subtitle">Sexual Repression Index Calculator</h2>
+        </header>
+
+        <section class="intro">
+            <h3 data-i18n="intro.title">基于科学研究的心理测评工具</h3>
+            <p data-i18n="intro.description">专业的性心理健康自我评估工具，基于多个经过验证的心理测量量表， 帮助您科学地了解自己的性心理特征，促进性健康和亲密关系的发展。</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-brain"></i></div>
+                    <div class="feature-text" data-i18n="intro.feature1">智能适应性评估系统会根据您的年龄段和个人背景自动选择最适合的量表组合</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="feature-text" data-i18n="intro.feature2">为14-17岁青少年提供专门的保护机制</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-user-check"></i></div>
+                    <div class="feature-text" data-i18n="intro.feature3">为无性经验用户提供文化敏感的评估内容，确保每个人都能获得准确和适宜的评估体验</div>
+                </div>
+            </div>
+
+            <div class="highlights">
+                <div class="highlight" data-i18n="intro.highlight1">8-15分钟快测</div>
+                <div class="highlight" data-i18n="intro.highlight2">4核心维度</div>
+                <div class="highlight" data-i18n="intro.highlight3">100%隐私保护</div>
+                <div class="highlight" data-i18n="intro.highlight4">科学研究验证</div>
+            </div>
+        </section>
+
+        <section class="test-options">
+            <h3 data-i18n="options.title">选择适合您的测评版本</h3>
+            <p data-i18n="options.description">我们提供两种测评版本，您可以根据可用时间和详细程度需求选择</p>
+            
+            <div class="options-container">
+                <div class="option recommended">
+                    <div class="option-header">
+                        <span class="recommendation-tag" data-i18n="options.recommended">推荐</span>
+                        <h4 data-i18n="options.quick.title">快速测评版</h4>
+                        <p data-i18n="options.quick.subtitle">适合初次使用和快速了解</p>
+                    </div>
+                    <ul>
+                        <li data-i18n="options.quick.item1">SIS/SES-SF 14项量表</li>
+                        <li data-i18n="options.quick.item2">Mosher性内疚10项简版</li>
+                        <li data-i18n="options.quick.item3">KISS-9性羞耻量表</li>
+                        <li data-i18n="options.quick.item4">SOS性观感筛查版</li>
+                    </ul>
+                    <div class="option-footer">
+                        <div class="time"><span data-i18n="options.time">预计用时</span><strong data-i18n="options.quick.time">8-15 分钟</strong></div>
+                        <div class="questions"><span data-i18n="options.questions">题目数量</span><strong data-i18n="options.quick.questions">33-42 题</strong></div>
+                    </div>
+                    <button class="start-btn" data-version="quick" data-i18n="options.start.quick">开始快速测评</button>
+                </div>
+                
+                <div class="option">
+                    <div class="option-header">
+                        <h4>完整测评版</h4>
+                        <p>更全面深入的专业分析</p>
+                    </div>
+                    <ul>
+                        <li>完整版SIS/SES量表</li>
+                        <li>完整Mosher性内疚量表</li>
+                        <li>KISS-9 + 额外维度分析</li>
+                        <li>BSAS性态度量表校标</li>
+                    </ul>
+                    <div class="option-footer">
+                        <div class="time">预计用时<strong>25-40 分钟</strong></div>
+                        <div class="questions">题目数量<strong>58-126 题</strong></div>
+                    </div>
+                    <button class="start-btn" data-version="full">开始完整测评</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="scientific-basis">
+            <h3>科学可靠的评估基础</h3>
+            <p>基于国际认可的心理测量学量表，经过严格验证的科学工具</p>
+            
+            <div class="basis-items">
+                <div class="basis-item">
+                    <h4>双控制模型</h4>
+                    <p>基于Janssen等人的SIS/SES双控制模型，测量性抑制和性兴奋系统</p>
+                </div>
+                <div class="basis-item">
+                    <h4>性内疚测量</h4>
+                    <p>采用Mosher性内疚量表，评估性相关的内疚感和道德负担</p>
+                </div>
+                <div class="basis-item">
+                    <h4>性羞耻评估</h4>
+                    <p>使用KISS-9量表测量性相关的羞耻体验和自我接纳</p>
+                </div>
+                <div class="basis-item">
+                    <h4>性观感调查</h4>
+                    <p>SOS量表评估对性刺激的情绪取向和接近回避倾向</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="privacy">
+            <h3>您的隐私是我们的首要关注</h3>
+            <div class="privacy-features">
+                <div class="privacy-feature">
+                    <div class="privacy-icon"><i class="fas fa-database"></i></div>
+                    <p>所有评估数据仅在您的设备本地处理和存储，不会上传到任何服务器。</p>
+                </div>
+                <div class="privacy-feature">
+                    <div class="privacy-icon"><i class="fas fa-user-lock"></i></div>
+                    <p>您拥有完全的数据控制权，可以随时删除或导出您的评估历史。</p>
+                </div>
+                <div class="privacy-guarantees">
+                    <span>本地数据存储</span>
+                    <span>完全匿名化</span>
+                    <span>可随时删除</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h3>准备好开始您的性心理健康之旅了吗？</h3>
+            <p>通过科学的自我评估，更好地了解自己，促进健康的性心理发展和亲密关系。</p>
+            <button class="start-btn main-cta" data-version="quick">开始测评</button>
+        </section>
+    </div>
+
+    <!-- 测评部分 -->
+    <div class="assessment-container" style="display: none;">
+        <div class="assessment-header">
+            <button class="back-btn"><i class="fas fa-arrow-left"></i> 返回</button>
+            <div class="progress-container">
+                <div class="progress-bar"></div>
+            </div>
+            <div class="question-counter">问题 <span id="current-question">1</span>/<span id="total-questions">0</span></div>
+        </div>
+
+        <div class="question-container">
+            <!-- 问题将通过JavaScript动态加载 -->
+        </div>
+
+        <div class="navigation-buttons">
+            <button class="prev-btn" disabled>上一题</button>
+            <button class="next-btn">下一题</button>
+        </div>
+    </div>
+
+    <!-- 结果页面 -->
+    <div class="results-container" style="display: none;">
+        <h2>您的性压抑指数评估结果</h2>
+        <div class="results-summary">
+            <div class="result-score">
+                <div class="score-circle">
+                    <span class="score-value">0</span>
+                </div>
+                <div class="score-label">总体性压抑指数</div>
+            </div>
+            
+            <div class="dimension-scores">
+                <!-- 维度分数将通过JavaScript动态加载 -->
+            </div>
+        </div>
+        
+        <div class="results-interpretation">
+            <!-- 解释将通过JavaScript动态加载 -->
+        </div>
+        
+        <div class="results-actions">
+            <button class="restart-btn">重新测评</button>
+            <button class="save-results-btn">保存结果</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
